@@ -1,0 +1,36 @@
+# Source files (only ship compiled dist/)
+src/
+tsconfig.json
+
+# Examples and docs (keep in git, exclude from npm)
+examples/
+QUICKSTART.md
+wrangler.example.toml
+
+# Development files
+.eslintrc.json
+.prettierrc
+
+# Tests
+*.test.ts
+*.spec.ts
+__tests__/
+coverage/
+
+# Build artifacts
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# CI/CD
+.github/
+
+# Misc
+.DS_Store
+*.log

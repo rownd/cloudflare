@@ -1,0 +1,40 @@
+# Cloudflare Workers Configuration Example
+# Copy this file to wrangler.toml and update with your settings
+
+name = "my-auth-worker"
+main = "examples/basic-worker.ts"
+compatibility_date = "2024-01-01"
+workers_dev = true
+
+# Account details (get from Cloudflare dashboard)
+# account_id = "your-account-id"
+
+# Environment variables (secrets)
+# Set these using: wrangler secret put <NAME>
+# - ROWND_APP_KEY
+# - ROWND_APP_SECRET
+
+# Or use environment variables for development
+[vars]
+# ROWND_APP_KEY = "your-app-key"
+# ROWND_APP_SECRET = "your-app-secret"
+
+# Routes for production (optional)
+# routes = [
+#   { pattern = "example.com/*", zone_name = "example.com" }
+# ]
+
+# Custom build configuration
+[build]
+command = "npm run build"
+# watch_dirs = ["src"]
+
+# Development configuration
+[env.development]
+name = "my-auth-worker-dev"
+# vars = { ENVIRONMENT = "development" }
+
+# Production configuration
+[env.production]
+name = "my-auth-worker-prod"
+# vars = { ENVIRONMENT = "production" }
